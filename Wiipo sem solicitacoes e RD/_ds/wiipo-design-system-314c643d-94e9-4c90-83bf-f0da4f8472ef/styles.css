@@ -1,0 +1,5 @@
+/* Wiipo Design System — global CSS entry point.
+   Consumers link THIS file. It only @imports; declare no rules here. */
+@import './tokens/fonts.css';
+@import './components/fig-tokens.css';
+@import './tokens/semantic.css';

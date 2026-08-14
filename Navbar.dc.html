@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<div style="display: flex; align-items: center; justify-content: center; padding: 16px 16px 20px; pointer-events: none; transition: transform .28s cubic-bezier(.32,.72,0,1),opacity .2s ease; transform: translateY({{ hideY }}); opacity: {{ hideOpacity }}; background-color: #FF000000">
+  <nav style="pointer-events:auto;background:#fff;border:1px solid #f3f3f6;border-radius:9999px;height:52px;width:100%;display:flex;align-items:center;justify-content:space-between;padding:0 16px;box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);">
+    <button onClick="{{ onInicio }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:none;cursor:pointer;padding:0;color:{{ cInicio }};">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9Z"></path></svg>
+      <span style="font-size:10px;font-weight:{{ wInicio }};">Início</span>
+    </button>
+    <button onClick="{{ onFlex }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:none;cursor:pointer;padding:0;color:{{ cFlex }};">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20"></path></svg>
+      <span style="font-size:10px;font-weight:{{ wFlex }};">Flex</span>
+    </button>
+    <button onClick="{{ onHolerite }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:none;cursor:pointer;padding:0;color:{{ cHolerite }};">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+      <span style="font-size:10px;font-weight:{{ wHolerite }};">Holerite</span>
+    </button>
+    <button onClick="{{ onSocial }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:none;cursor:pointer;padding:0;color:{{ cSocial }};">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path><line x1="8" y1="12" x2="8" y2="12"></line><line x1="12" y1="12" x2="12" y2="12"></line><line x1="16" y1="12" x2="16" y2="12"></line></svg>
+      <span style="font-size:10px;font-weight:{{ wSocial }};">Social</span>
+    </button>
+    <button onClick="{{ onMenu }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:none;cursor:pointer;padding:0;color:{{ cMenu }};">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+      <span style="font-size:10px;font-weight:{{ wMenu }};">Menu</span>
+    </button>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:375,&quot;height&quot;:92},&quot;active&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;inicio&quot;,&quot;options&quot;:[&quot;inicio&quot;,&quot;flex&quot;,&quot;holerite&quot;,&quot;social&quot;,&quot;menu&quot;],&quot;tsType&quot;:&quot;string&quot;},&quot;hideY&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;string&quot;},&quot;hideOpacity&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;number&quot;},&quot;onInicio&quot;:{&quot;editor&quot;:null},&quot;onFlex&quot;:{&quot;editor&quot;:null},&quot;onHolerite&quot;:{&quot;editor&quot;:null},&quot;onSocial&quot;:{&quot;editor&quot;:null},&quot;onMenu&quot;:{&quot;editor&quot;:null}}">
+class Component extends DCLogic {
+  renderVals() {
+    const a = this.props.active;
+    const c = (k) => (a === k ? '#5734d9' : '#7a7a86');
+    const w = (k) => (a === k ? 600 : 500);
+    return {
+      cInicio: c('inicio'), cFlex: c('flex'), cHolerite: c('holerite'), cSocial: c('social'), cMenu: c('menu'),
+      wInicio: w('inicio'), wFlex: w('flex'), wHolerite: w('holerite'), wSocial: w('social'), wMenu: w('menu'),
+      hideY: this.props.hideY ?? '0',
+      hideOpacity: this.props.hideOpacity ?? 1,
+      onInicio: this.props.onInicio, onFlex: this.props.onFlex,
+      onHolerite: this.props.onHolerite, onSocial: this.props.onSocial,
+      onMenu: this.props.onMenu,
+    };
+  }
+}
+</script>
+</body>
+</html>

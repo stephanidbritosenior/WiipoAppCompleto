@@ -1,0 +1,4 @@
+/* Wiipo uses Urbanist as its single typeface (all UI weights) with Roboto as a
+   secondary/data face. Both are available on Google Fonts — no binaries ship in
+   the source Figma, so these are the canonical webfonts, not substitutions. */
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap');

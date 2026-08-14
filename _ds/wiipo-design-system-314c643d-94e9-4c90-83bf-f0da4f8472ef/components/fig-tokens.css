@@ -1,0 +1,154 @@
+/* Generated from Figma Variables. First mode = :root default.
+   FLOAT tokens are unitless — multiply by 1px in calc() where a length is needed. */
+
+:root {
+  --amber-amber-100: rgb(246,240,225); /* @kind color */
+  --amber-amber-200: rgb(243,229,199); /* @kind color */
+  --amber-amber-300: rgb(233,200,121); /* @kind color */
+  --amber-amber-400: rgb(223,174,69); /* @kind color */
+  --amber-amber-500: rgb(217,148,31); /* @kind color */
+  --amber-amber-50: rgb(252,250,245); /* @kind color */
+  --amber-amber-600: rgb(185,125,26); /* @kind color */
+  --amber-amber-700: rgb(149,101,21); /* @kind color */
+  --amber-amber-800: rgb(114,77,17); /* @kind color */
+  --amber-amber-900: rgb(81,55,12); /* @kind color */
+  --amber-amber-950: rgb(51,35,7); /* @kind color */
+  --blue-blue-100: rgb(233,238,246); /* @kind color */
+  --blue-blue-200: rgb(220,230,243); /* @kind color */
+  --blue-blue-300: rgb(164,194,233); /* @kind color */
+  --blue-blue-400: rgb(106,155,223); /* @kind color */
+  --blue-blue-500: rgb(52,116,217); /* @kind color */
+  --blue-blue-50: rgb(245,248,252); /* @kind color */
+  --blue-blue-600: rgb(43,98,185); /* @kind color */
+  --blue-blue-700: rgb(35,79,149); /* @kind color */
+  --blue-blue-800: rgb(29,60,114); /* @kind color */
+  --blue-blue-900: rgb(21,43,81); /* @kind color */
+  --blue-blue-950: rgb(13,27,51); /* @kind color */
+  --border-border-bold: 8; /* @kind spacing */
+  --border-border-thin: 1; /* @kind spacing */
+  --gray-gray-100: rgb(250,250,251); /* @kind color */
+  --gray-gray-200: rgb(243,243,246); /* @kind color */
+  --gray-gray-300: rgb(229,229,234); /* @kind color */
+  --gray-gray-400: rgb(182,182,193); /* @kind color */
+  --gray-gray-500: rgb(122,122,134); /* @kind color */
+  --gray-gray-50: rgb(255,255,255); /* @kind color */
+  --gray-gray-600: rgb(92,92,102); /* @kind color */
+  --gray-gray-700: rgb(66,66,74); /* @kind color */
+  --gray-gray-800: rgb(41,41,47); /* @kind color */
+  --gray-gray-900: rgb(23,23,28); /* @kind color */
+  --gray-gray-950: rgb(0,0,0); /* @kind color */
+  --green-green-100: rgb(233,246,239); /* @kind color */
+  --green-green-200: rgb(220,243,231); /* @kind color */
+  --green-green-300: rgb(164,233,197); /* @kind color */
+  --green-green-400: rgb(106,223,159); /* @kind color */
+  --green-green-500: rgb(52,178,111); /* @kind color */
+  --green-green-50: rgb(245,252,248); /* @kind color */
+  --green-green-600: rgb(43,149,93); /* @kind color */
+  --green-green-700: rgb(35,120,75); /* @kind color */
+  --green-green-800: rgb(29,92,58); /* @kind color */
+  --green-green-900: rgb(21,65,41); /* @kind color */
+  --green-green-950: rgb(13,41,26); /* @kind color */
+  --jf-border-color-muted: rgb(216,221,232); /* @kind color */
+  --jf-container-spacing-gap-stack-xs2: var(--jf-spacing-gap-xs);
+  --jf-dimension-0: 0; /* @kind spacing */
+  --jf-dimension-3: 8; /* @kind spacing */
+  --jf-gap-0: 0;
+  --jf-gap-none: var(--jf-dimension-0);
+  --jf-size-xg: 64;
+  --jf-spacing-gap-xs: var(--jf-dimension-3);
+  --orange-orange-100: rgb(246,237,233); /* @kind color */
+  --orange-orange-200: rgb(243,227,220); /* @kind color */
+  --orange-orange-300: rgb(233,187,164); /* @kind color */
+  --orange-orange-400: rgb(223,147,106); /* @kind color */
+  --orange-orange-500: rgb(217,107,52); /* @kind color */
+  --orange-orange-50: rgb(252,248,245); /* @kind color */
+  --orange-orange-600: rgb(185,90,43); /* @kind color */
+  --orange-orange-700: rgb(149,72,35); /* @kind color */
+  --orange-orange-800: rgb(114,55,29); /* @kind color */
+  --orange-orange-900: rgb(81,39,21); /* @kind color */
+  --orange-orange-950: rgb(51,25,13); /* @kind color */
+  --pink-pink-100: rgb(255,230,250); /* @kind color */
+  --pink-pink-200: rgb(255,209,246); /* @kind color */
+  --pink-pink-300: rgb(255,163,236); /* @kind color */
+  --pink-pink-400: rgb(255,92,226); /* @kind color */
+  --pink-pink-500: rgb(255,0,216); /* @kind color */
+  --pink-pink-50: rgb(255,245,253); /* @kind color */
+  --pink-pink-600: rgb(217,0,184); /* @kind color */
+  --pink-pink-700: rgb(176,0,149); /* @kind color */
+  --pink-pink-800: rgb(133,0,113); /* @kind color */
+  --pink-pink-900: rgb(92,0,78); /* @kind color */
+  --pink-pink-950: rgb(56,0,47); /* @kind color */
+  --red-red-100: rgb(246,233,236); /* @kind color */
+  --red-red-200: rgb(243,220,226); /* @kind color */
+  --red-red-300: rgb(233,164,177); /* @kind color */
+  --red-red-400: rgb(223,106,127); /* @kind color */
+  --red-red-500: rgb(217,52,79); /* @kind color */
+  --red-red-50: rgb(252,245,247); /* @kind color */
+  --red-red-600: rgb(185,43,67); /* @kind color */
+  --red-red-700: rgb(149,35,54); /* @kind color */
+  --red-red-800: rgb(114,29,44); /* @kind color */
+  --red-red-900: rgb(81,21,31); /* @kind color */
+  --red-red-950: rgb(51,13,20); /* @kind color */
+  --rounded-rounded-full: 999;
+  --rounded-rounded-lg: 12;
+  --rounded-rounded-md: 8;
+  --rounded-rounded-none: 0;
+  --rounded-rounded-sm: 4;
+  --rounded-rounded-xl: 16;
+  --space-050: 4;
+  --space-250: 20;
+  --space-800: 64;
+  --space-space-0: 0;
+  --space-space-10: 40;
+  --space-space-11: 44;
+  --space-space-12: 48;
+  --space-space-13: 52;
+  --space-space-14: 56;
+  --space-space-15: 60;
+  --space-space-16: 64;
+  --space-space-17: 68;
+  --space-space-18: 72;
+  --space-space-19: 76;
+  --space-space-1: 4;
+  --space-space-20: 80;
+  --space-space-2: 8;
+  --space-space-30: 120;
+  --space-space-3: 12;
+  --space-space-40: 160;
+  --space-space-4: 16;
+  --space-space-50: 200;
+  --space-space-5: 20;
+  --space-space-6: 24;
+  --space-space-7: 28;
+  --space-space-8: 32;
+  --space-space-9: 36;
+  --teal-teal-100: rgb(233,246,245); /* @kind color */
+  --teal-teal-200: rgb(220,243,241); /* @kind color */
+  --teal-teal-300: rgb(164,233,227); /* @kind color */
+  --teal-teal-400: rgb(106,223,212); /* @kind color */
+  --teal-teal-500: rgb(52,178,168); /* @kind color */
+  --teal-teal-50: rgb(245,252,251); /* @kind color */
+  --teal-teal-600: rgb(43,149,141); /* @kind color */
+  --teal-teal-700: rgb(35,120,114); /* @kind color */
+  --teal-teal-800: rgb(29,92,87); /* @kind color */
+  --teal-teal-900: rgb(21,65,62); /* @kind color */
+  --teal-teal-950: rgb(13,41,39); /* @kind color */
+  --violet-violet-100: rgb(240,238,248); /* @kind color */
+  --violet-violet-200: rgb(225,220,243); /* @kind color */
+  --violet-violet-300: rgb(179,164,233); /* @kind color */
+  --violet-violet-400: rgb(133,106,223); /* @kind color */
+  --violet-violet-500: rgb(87,52,217); /* @kind color */
+  --violet-violet-50: rgb(247,246,252); /* @kind color */
+  --violet-violet-600: rgb(75,43,185); /* @kind color */
+  --violet-violet-700: rgb(60,35,149); /* @kind color */
+  --violet-violet-800: rgb(45,29,114); /* @kind color */
+  --violet-violet-900: rgb(33,21,81); /* @kind color */
+  --violet-violet-950: rgb(20,13,51); /* @kind color */
+}
+
+:root[data-theme="dark"], .dark {
+  --jf-border-color-muted: rgb(34,41,59); /* @kind color */
+  --jf-container-spacing-gap-stack-xs2: var(--jf-spacing-gap-xs);
+  --jf-dimension-3: 8; /* @kind spacing */
+  --jf-spacing-gap-xs: var(--jf-dimension-3);
+}
